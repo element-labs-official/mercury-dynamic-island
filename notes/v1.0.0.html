@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MErcury Dynamic Island v1.0.0 — Release Notes</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.55;
+        color: #f4f5f9;
+        background: #0b0c12;
+      }
+      .card {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 22px 24px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: linear-gradient(160deg, #161822 0%, #0d0e14 100%);
+      }
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: #91e5ce;
+        background: rgba(145, 229, 206, 0.12);
+        border: 1px solid rgba(145, 229, 206, 0.3);
+      }
+      .date {
+        font-size: 12px;
+        color: #9ea2b3;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        font-weight: 700;
+      }
+      p.lead {
+        margin: 0 0 16px;
+        color: #c7cad6;
+      }
+      h2 {
+        margin: 18px 0 8px;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #b7a6fa;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 6px 0;
+        color: #e6e8f0;
+      }
+      .note {
+        margin-top: 18px;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        background: rgba(255, 255, 255, 0.03);
+        font-size: 12.5px;
+        color: #9ea2b3;
+      }
+      code {
+        font-family: Consolas, "Cascadia Mono", monospace;
+        color: #f4f5f9;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="meta">
+        <span class="badge">v1.0.0 · Stable</span>
+        <span class="date">Released 2026-12-15 · Windows 10/11 x64</span>
+      </div>
+      <h1>MErcury Dynamic Island v1.0.0</h1>
+      <p class="lead">
+        Initial v1.0.0 public release featuring the unified Free Core Forever +
+        7-Day Pro Trial binary, offline-verifiable Pro licensing, and silent
+        in-place updates.
+      </p>
+
+      <h2>What&rsquo;s New</h2>
+      <ul>
+        <li>
+          <strong>Idle performance.</strong> On one Windows PC, MErcury averaged
+          5.53 MB of resident memory and 0.26% of one CPU core across two
+          15-second idle samples. Neither sample recorded a redraw.
+        </li>
+        <li>
+          <strong>v1 Core Free Forever:</strong> Music + synced lyrics, system
+          HUDs, 3D/clip Bluetooth cards, Pomodoro, Water, To-Do, Prayer,
+          Weather, Clipboard, and Core File Shelf remain free forever.
+        </li>
+        <li>
+          <strong>7-Day Pro Trial &amp; Offline Pro Verification:</strong>
+          Includes Ed25519 offline license verification and hardware-accelerated
+          Pro developer/designer modules.
+        </li>
+        <li>
+          <strong>Zero-UAC Per-User Installer:</strong> Installs cleanly into
+          <code>%LOCALAPPDATA%\Programs\MErcury</code> without admin prompts.
+        </li>
+      </ul>
+
+      <div class="note">
+        <strong>Your Data Stays Safe:</strong> Upgrading never overwrites your
+        settings, themes, or license data stored under
+        <code>%LOCALAPPDATA%\MErcury</code> and <code>%APPDATA%\MErcury</code>.
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "latest": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "major": 1,
+      "date": "2026-12-15",
+      "channel": "stable",
+      "licenseNote": "Unlocked by all v1.x perpetual licenses.",
+      "size": 20318479,
+      "sha256": "4a4838ea0cccac538dad77c6a470b97f7c75e170d90be7b1b7443f88ffa0916b",
+      "highlights": [
+        "Unified x64 installer with v1 Core Free Forever and built-in 7-day Pro Trial",
+        "Two 15-second idle tests on one PC averaged 5.53 MB of resident memory and 0.26% of one CPU core",
+        "144 Hz analytical spring physics across 10 native Direct2D/Direct3D 11 workspaces",
+        "Local DPAPI-protected data and zero-UAC per-user install in %LOCALAPPDATA%\\Programs\\MErcury"
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.0.0/MErcury-Setup-v1.0.0.exe"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#d6ecff" />
+    <title>Privacy Policy — MErcury Dynamic Island</title>
+    <link rel="icon" type="image/png" href="./brand/mercury-icon.png" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" crossorigin href="./assets/reading-B7eDBJp9.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="top">
+        <a href="./"><img src="./brand/mercury-icon.png" alt="" width="46" />MErcury</a>
+        <a href="./manage.html">Manage License</a>
+      </div>
+      <article class="card">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Effective Date: 2026-12-15 &middot; MErcury Dynamic Island</p>
+
+        <h2>1. Zero Telemetry Desktop App</h2>
+        <p>
+          MErcury Dynamic Island runs natively on Windows 10/11 without analytics SDKs,
+          advertising trackers, or background telemetry. Your settings, timers, water logs,
+          tasks, clipboard history, and shelf paths stay strictly on your local drive under
+          <code>%LOCALAPPDATA%\MErcury</code> and <code>%APPDATA%\MErcury</code>.
+        </p>
+
+        <h2>2. Data Collected When Purchasing or Activating Pro</h2>
+        <ul>
+          <li><strong>Payment &amp; Tax Data:</strong> Handled exclusively by our Merchant of Record. MErcury never sees or stores your card number or billing address.</li>
+          <li><strong>License Records:</strong> Your purchase email address, order reference, and license tier are stored in Cloudflare D1 solely to issue keys and verify 30-day self-service device resets.</li>
+          <li><strong>Hardware Identifier (HWID):</strong> During Pro activation, the app computes a one-way salted <code>SHA-256</code> hash from Windows MachineGuid and SMBIOS UUID to enforce the 2-PC seat limit. Raw hardware identifiers never leave your PC.</li>
+        </ul>
+
+        <h2>3. Local Encryption &amp; Offline Operation</h2>
+        <p>
+          Activated Pro licenses and optional BYOK AI provider keys are encrypted on disk with
+          Windows DPAPI (<code>CryptProtectData</code>). After activation, Pro license checks run
+          100% offline with zero background network polling.
+        </p>
+
+        <h2>4. Optional Online Features</h2>
+        <p>
+          Opt-in features (LRCLIB synced lyrics, live FX conversion, weather, or user-configured
+          AI prompts) connect only to their named external services when triggered by you.
+        </p>
+
+        <h2>5. Data Deletion (GDPR / Privacy Requests)</h2>
+        <p>
+          To request erasure of your email and device activation records, contact
+          <a href="mailto:veeshnageeth234@gmail.com">veeshnageeth234@gmail.com</a>. Anonymized order IDs may be
+          retained strictly where required for tax/chargeback audit compliance.
+        </p>
+
+        <footer>
+          <a href="./">Overview</a>
+          <a href="./#download">Download</a>
+          <a href="./manage.html">Manage License</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="./refunds.html">Refund Policy</a>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
