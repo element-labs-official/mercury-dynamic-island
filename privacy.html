@@ -47,8 +47,16 @@
         <ul>
           <li><strong>Payment &amp; Tax Data:</strong> Handled exclusively by our Merchant of Record. MErcury never sees or stores your card number or billing address.</li>
           <li><strong>License Records:</strong> Element Labs stores your purchase email address, checkout and order references, and license tier in Cloudflare D1 to issue keys, confirm email dispatch, and verify device resets. Opening license recovery passes the order reference and email to the management page, which removes them from the address bar.</li>
-          <li><strong>Hardware Identifier (HWID):</strong> During Pro activation, the app computes a one-way salted <code>SHA-256</code> hash from Windows MachineGuid and SMBIOS UUID to enforce the 2-PC seat limit. Raw hardware identifiers never leave your PC.</li>
+          <li><strong>Hardware Identifier (HWID):</strong> During Pro activation, the app computes a one-way <code>SHA-256</code> hash from Windows MachineGuid and SMBIOS UUID to enforce the 2-PC seat limit. Raw hardware identifiers never leave your PC.</li>
         </ul>
+
+        <p>
+          For a new trial, Cloudflare Turnstile checks the request and Resend emails a code valid for
+          15 minutes. We keep a keyed hash of the verified email and one-way hashes identifying the
+          installation and, when available, the PC firmware UUID to enforce one trial per address and PC.
+          The trial database stores a hash of the code. During the trial the app checks its original
+          expiry and server time using the installation hash at the same intervals as license checks.
+        </p>
 
         <h2>3. Local Encryption &amp; Offline Operation</h2>
         <p>

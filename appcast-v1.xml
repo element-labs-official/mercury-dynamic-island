@@ -6,6 +6,13 @@
     <description>v1.x maintenance channel for MErcury Dynamic Island (Windows 10/11 x64).</description>
     <language>en</language>
     <item>
+      <title>MErcury Dynamic Island v1.0.2</title>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>1.0.2</sparkle:version>
+      <sparkle:releaseNotesLink>https://elementlabs.site/notes/v1.0.2.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.0.2/MErcury-Setup-v1.0.2.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="xWvP1JHzWmpxPUdyLkR1IP9OCvmSbhVunSwv0aR/NQZX2gEYXvfrUt1aaZ96YUCt351zh3ymTswMNgJlWeWrBA==" length="20325537" type="application/octet-stream" />
+    </item>
+    <item>
       <title>MErcury Dynamic Island v1.0.1</title>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <sparkle:version>1.0.1</sparkle:version>
