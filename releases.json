@@ -1,6 +1,21 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "releases": [
+    {
+      "version": "1.0.1",
+      "major": 1,
+      "date": "2026-12-15",
+      "channel": "stable",
+      "licenseNote": "Unlocked by all v1.x perpetual licenses.",
+      "size": 20320127,
+      "sha256": "65e375ee675c088b1653a4841be9ff35114ddffe1f3110a4c12e2b056cd5661c",
+      "highlights": [
+        "Open license management, pricing and update links directly on elementlabs.site",
+        "Find the support address and five community shortcuts in Settings > About",
+        "Use the same license and device seats across the Windows app and web portal"
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.0.1/MErcury-Setup-v1.0.1.exe"
+    },
     {
       "version": "1.0.0",
       "major": 1,
