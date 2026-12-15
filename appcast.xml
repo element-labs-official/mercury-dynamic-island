@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>MErcury Dynamic Island Updates</title>
-    <link>https://element-labs-official.github.io/mercury-dynamic-island/appcast.xml</link>
+    <link>https://elementlabs.site/appcast.xml</link>
     <description>Latest release channel for MErcury Dynamic Island (Windows 10/11 x64).</description>
     <language>en</language>
     <item>
       <title>MErcury Dynamic Island v1.0.0</title>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0530</pubDate>
       <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:releaseNotesLink>https://element-labs-official.github.io/mercury-dynamic-island/notes/v1.0.0.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink>https://elementlabs.site/notes/v1.0.0.html</sparkle:releaseNotesLink>
       <enclosure url="https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.0.0/MErcury-Setup-v1.0.0.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="B3R7HfeCGjs/2gM/58f/cgpulFJ9SC4s/6K2ZEmjA7jd3TneI0tbS8A9MLRtAAutmas/QTf/sEvi0C5puWHIBw==" length="20318479" type="application/octet-stream" />
     </item>
   </channel>
