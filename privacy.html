@@ -4,8 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#d6ecff" />
-    <title>Privacy Policy — MErcury Dynamic Island</title>
+    <title>MErcury Privacy Policy — Element Labs</title>
+    <meta name="description" content="Learn how MErcury stores data locally on Windows and how Element Labs handles purchase details, license checks, and device resets." />
     <link rel="canonical" href="https://elementlabs.site/privacy.html" />
+    <meta property="og:site_name" content="Element Labs" />
+    <meta property="og:title" content="MErcury Privacy Policy — Element Labs" />
+    <meta property="og:description" content="Learn how MErcury stores data locally on Windows and how Element Labs handles purchase details, license checks, and device resets." />
+    <meta property="og:url" content="https://elementlabs.site/privacy.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://elementlabs.site/brand/mercury-lockup-dark.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="576" />
+    <meta property="og:image:alt" content="MErcury Dynamic Island silver logo on black" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MErcury Privacy Policy — Element Labs" />
+    <meta name="twitter:description" content="Learn how MErcury stores data locally on Windows and how Element Labs handles purchase details, license checks, and device resets." />
+    <meta name="twitter:image" content="https://elementlabs.site/brand/mercury-lockup-dark.jpg" />
+    <meta name="twitter:image:alt" content="MErcury Dynamic Island silver logo on black" />
     <link rel="icon" type="image/png" href="./brand/mercury-icon.png" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
     <link rel="stylesheet" crossorigin href="./assets/reading-B7eDBJp9.css">
@@ -13,7 +28,7 @@
   <body>
     <main class="wrap">
       <div class="top">
-        <a href="./"><img src="./brand/mercury-icon.png" alt="" width="46" />MErcury</a>
+        <a href="./"><img src="./brand/mercury-icon.png" alt="MErcury Dynamic Island logo" width="46" />MErcury</a>
         <a href="./manage.html">Manage License</a>
       </div>
       <article class="card">
@@ -31,15 +46,18 @@
         <h2>2. Data Collected When Purchasing or Activating Pro</h2>
         <ul>
           <li><strong>Payment &amp; Tax Data:</strong> Handled exclusively by our Merchant of Record. MErcury never sees or stores your card number or billing address.</li>
-          <li><strong>License Records:</strong> Your purchase email address, order reference, and license tier are stored in Cloudflare D1 solely to issue keys and verify 30-day self-service device resets.</li>
+          <li><strong>License Records:</strong> Element Labs stores your purchase email address, checkout and order references, and license tier in Cloudflare D1 to issue keys, confirm email dispatch, and verify device resets. Opening license recovery passes the order reference and email to the management page, which removes them from the address bar.</li>
           <li><strong>Hardware Identifier (HWID):</strong> During Pro activation, the app computes a one-way salted <code>SHA-256</code> hash from Windows MachineGuid and SMBIOS UUID to enforce the 2-PC seat limit. Raw hardware identifiers never leave your PC.</li>
         </ul>
 
         <h2>3. Local Encryption &amp; Offline Operation</h2>
         <p>
           Activated Pro licenses and optional BYOK AI provider keys are encrypted on disk with
-          Windows DPAPI (<code>CryptProtectData</code>). After activation, Pro license checks run
-          100% offline with zero background network polling.
+          Windows DPAPI (<code>CryptProtectData</code>). MErcury verifies the signed license locally when offline.
+          Starting with v1.0.2, the app sends the license key and hashed device identifier over HTTPS to
+          check for a seat reset or revocation at startup, on reconnect, after wake, when opening
+          MErcury Pro settings, and every six hours. A network failure preserves the local license.
+          The app also checks the public update feed for new releases.
         </p>
 
         <h2>4. Optional Online Features</h2>
