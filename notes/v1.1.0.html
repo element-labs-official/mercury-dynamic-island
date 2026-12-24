@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MErcury Dynamic Island v1.1.0 Release Notes — Element Labs</title>
+    <meta name="description" content="See what changed in MErcury v1.1.0 for Windows, including smoother tab switching, Liquid Glass, and a choice of graphics renderer." />
+    <link rel="canonical" href="https://elementlabs.site/notes/v1.1.0.html" />
+    <meta property="og:site_name" content="Element Labs" />
+    <meta property="og:title" content="MErcury Dynamic Island v1.1.0 Release Notes — Element Labs" />
+    <meta property="og:description" content="See what changed in MErcury v1.1.0 for Windows, including smoother tab switching, Liquid Glass, and a choice of graphics renderer." />
+    <meta property="og:url" content="https://elementlabs.site/notes/v1.1.0.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://elementlabs.site/brand/mercury-lockup-dark.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="576" />
+    <meta property="og:image:alt" content="MErcury Dynamic Island silver logo on black" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MErcury Dynamic Island v1.1.0 Release Notes — Element Labs" />
+    <meta name="twitter:description" content="See what changed in MErcury v1.1.0 for Windows, including smoother tab switching, Liquid Glass, and a choice of graphics renderer." />
+    <meta name="twitter:image" content="https://elementlabs.site/brand/mercury-lockup-dark.jpg" />
+    <meta name="twitter:image:alt" content="MErcury Dynamic Island silver logo on black" />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.55;
+        color: #f4f5f9;
+        background: #0b0c12;
+      }
+      .card {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 22px 24px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: linear-gradient(160deg, #161822 0%, #0d0e14 100%);
+      }
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: #91e5ce;
+        background: rgba(145, 229, 206, 0.12);
+        border: 1px solid rgba(145, 229, 206, 0.3);
+      }
+      .date {
+        font-size: 12px;
+        color: #9ea2b3;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        font-weight: 700;
+      }
+      p.lead {
+        margin: 0 0 16px;
+        color: #c7cad6;
+      }
+      h2 {
+        margin: 18px 0 8px;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #b7a6fa;
+      }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      li {
+        margin: 6px 0;
+        color: #e6e8f0;
+      }
+      .note {
+        margin-top: 18px;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        background: rgba(255, 255, 255, 0.03);
+        font-size: 12.5px;
+        color: #9ea2b3;
+      }
+      code {
+        font-family: Consolas, "Cascadia Mono", monospace;
+        color: #f4f5f9;
+      }
+      a { color: #91e5ce; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="meta">
+        <span class="badge">v1.1.0 · Stable</span>
+        <span class="date">Released 2026-12-24 · Windows 10/11 x64</span>
+      </div>
+      <h1>MErcury Dynamic Island v1.1.0</h1>
+      <p class="lead">Switch pages smoothly, adjust sound and brightness with finer control, and choose how Windows renders the island.</p>
+      <h2>What changed</h2>
+      <ul>
+        <li>Rapid tab switches now continue from the page on screen. The glass tint follows the transition, including when you reverse direction.</li>
+        <li>In <strong>Settings → Appearance → Motion &amp; Rendering</strong>, select CPU or GPU and restart MErcury. CPU stays the default. GPU mode falls back to software if hardware initialization fails.</li>
+        <li>Open <strong>Settings → MErcury Pro → Glass Studio</strong> to preview island-wide Liquid Glass. Paid Pro extends the effect to alerts, pages and side bubbles. WhatsApp notifications show the symbol on glass and retain their original artwork on OLED.</li>
+        <li>Control Center sliders now track your pointer through release, even at low volume. Tap the speaker to mute or the sun to cycle brightness.</li>
+        <li>Pro adds customizable shortcuts and a Ports and System workspace for viewing local ports and system activity.</li>
+        <li>Assist adds spoken replies and optional offline English dictation. For dictation, extract the <a href="https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.1.0/MErcury-Offline-Dictation-English-v1.1.0-x64.zip">English voice pack</a> beside <code>MErcury.exe</code> so the helper is in <code>voice&#92;MercuryVoice.exe</code>.</li>
+      </ul>
+      <div class="note">Run the installer over your current version to keep your settings, license and remaining trial time. Existing v1.x perpetual licenses cover this update.</div>
+    </main>
+  </body>
+</html>

@@ -1,6 +1,21 @@
 {
-  "latest": "1.0.2",
+  "latest": "1.1.0",
   "releases": [
+    {
+      "version": "1.1.0",
+      "major": 1,
+      "date": "2026-12-24",
+      "channel": "stable",
+      "licenseNote": "Unlocked by all v1.x perpetual licenses.",
+      "size": 39201241,
+      "sha256": "97c89745248f1d7216a85d7d7820d4a610b6decc336d053291de125c3a9c3f62",
+      "highlights": [
+        "Switch tabs smoothly and choose CPU or GPU rendering in Appearance",
+        "Extend Liquid Glass across the island with paid Pro and fine-tune sound and brightness in Control Center",
+        "Explore Shortcut Studio, Ports and System, and optional offline English dictation"
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.1.0/MErcury-Setup-v1.1.0.exe"
+    },
     {
       "version": "1.0.2",
       "major": 1,
