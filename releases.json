@@ -1,6 +1,21 @@
 {
-  "latest": "1.1.0",
+  "latest": "1.1.1",
   "releases": [
+    {
+      "version": "1.1.1",
+      "major": 1,
+      "date": "2026-12-25",
+      "channel": "stable",
+      "licenseNote": "Core stays free. Pro access follows your license’s version and update window.",
+      "size": 102570024,
+      "sha256": "c2d11dc4e9f3f86d969e2d6929cd5896eae1ed2afe89af84513222598af6c0e2",
+      "highlights": [
+        "English dictation now comes with the installer and runs on your PC.",
+        "New installs start at 80% size. Paid Pro turns on Liquid Glass by default.",
+        "The island releases drawing resources when idle and shows clearer feedback while you speak."
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.1.1/MErcury-Setup-v1.1.1.exe"
+    },
     {
       "version": "1.1.0",
       "major": 1,
