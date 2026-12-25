@@ -1,6 +1,21 @@
 {
-  "latest": "1.1.1",
+  "latest": "1.1.2",
   "releases": [
+    {
+      "version": "1.1.2",
+      "major": 1,
+      "date": "2026-12-25",
+      "channel": "stable",
+      "licenseNote": "Core stays free. Pro access follows your license's version and update window.",
+      "size": 106602998,
+      "sha256": "1829dd687f118315e56b5dfaab1d0e067eecf6c27b34958b7a7eb5edde895c48",
+      "highlights": [
+        "The compact notification badge shows one dot even when several apps send messages. The unread count still includes every sender.",
+        "Six new Pro previews show Liquid Glass, timer pods, synced lyrics, Bluetooth, Ghost Mode and widgets.",
+        "Open Settings and choose MErcury Pro to watch the clips or see stills with reduced motion."
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.1.2/MErcury-Setup-v1.1.2.exe"
+    },
     {
       "version": "1.1.1",
       "major": 1,
