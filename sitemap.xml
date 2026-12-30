@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://elementlabs.site/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://elementlabs.site/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://elementlabs.site/manage.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://elementlabs.site/privacy.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://elementlabs.site/refunds.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -11,4 +11,5 @@
   <url><loc>https://elementlabs.site/notes/v1.1.0.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://elementlabs.site/notes/v1.1.1.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://elementlabs.site/notes/v1.1.2.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://elementlabs.site/notes/v1.1.3.html</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

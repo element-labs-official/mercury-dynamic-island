@@ -1,6 +1,21 @@
 {
-  "latest": "1.1.2",
+  "latest": "1.1.3",
   "releases": [
+    {
+      "version": "1.1.3",
+      "major": 1,
+      "date": "2026-12-30",
+      "channel": "stable",
+      "licenseNote": "Core stays free. Pro access follows your license's version and update window.",
+      "size": 140704464,
+      "sha256": "023a9b7eb42fbe2869bdb6d44c2e6d5113364aa0a46e4dbd2dfe46305b82ad2d",
+      "highlights": [
+        "Liquid Glass reflections follow the island as it opens, closes and switches tabs. Quick changes of direction stay smooth.",
+        "Pro users can adjust each glass edge, reduce reflections on the compact island and preview the motion in Settings.",
+        "Music picks the playing session more reliably. This update also fixes the duplicate island in the colour picker and improves greeting animations."
+      ],
+      "url": "https://github.com/element-labs-official/mercury-dynamic-island/releases/download/v1.1.3/MErcury-Setup-v1.1.3.exe"
+    },
     {
       "version": "1.1.2",
       "major": 1,
