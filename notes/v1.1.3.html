@@ -20,93 +20,25 @@
     <meta name="twitter:description" content="MErcury v1.1.3 brings smoother Liquid Glass transitions, adjustable edges and more reliable music artwork to Windows." />
     <meta name="twitter:image" content="https://elementlabs.site/brand/mercury-lockup-dark.jpg" />
     <meta name="twitter:image:alt" content="MErcury Dynamic Island silver logo on black" />
+    <meta name="theme-color" content="#f6f9fc" />
+    <link rel="icon" type="image/png" href="../brand/mercury-icon.png" />
     <style>
-      :root {
-        color-scheme: dark;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        padding: 20px;
-        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-        font-size: 14px;
-        line-height: 1.55;
-        color: #f4f5f9;
-        background: #0b0c12;
-      }
-      .card {
-        max-width: 640px;
-        margin: 0 auto;
-        padding: 22px 24px;
-        border-radius: 16px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        background: linear-gradient(160deg, #161822 0%, #0d0e14 100%);
-      }
-      .meta {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        align-items: center;
-        margin-bottom: 10px;
-      }
-      .badge {
-        display: inline-block;
-        padding: 3px 10px;
-        border-radius: 999px;
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 0.02em;
-        color: #91e5ce;
-        background: rgba(145, 229, 206, 0.12);
-        border: 1px solid rgba(145, 229, 206, 0.3);
-      }
-      .date {
-        font-size: 12px;
-        color: #9ea2b3;
-      }
-      h1 {
-        margin: 0 0 8px;
-        font-size: 20px;
-        font-weight: 700;
-      }
-      p.lead {
-        margin: 0 0 16px;
-        color: #c7cad6;
-      }
-      h2 {
-        margin: 18px 0 8px;
-        font-size: 13px;
-        text-transform: uppercase;
-        letter-spacing: 0.06em;
-        color: #b7a6fa;
-      }
-      ul {
-        margin: 0;
-        padding-left: 18px;
-      }
-      li {
-        margin: 6px 0;
-        color: #e6e8f0;
-      }
-      .note {
-        margin-top: 18px;
-        padding: 12px 14px;
-        border-radius: 10px;
-        border: 1px solid rgba(255, 255, 255, 0.09);
-        background: rgba(255, 255, 255, 0.03);
-        font-size: 12.5px;
-        color: #9ea2b3;
-      }
-      code {
-        font-family: Consolas, "Cascadia Mono", monospace;
-        color: #f4f5f9;
-      }
-      a { color: #91e5ce; }
+      /* Keep release notes legible when embedded by the desktop updater. */
+      body { margin:18px; font:14px/1.55 "Segoe UI",sans-serif; color:#e4e6f4; background:#0c0e1b; }
+      h1 { font-size:22px; }
+      h2 { font-size:17px; }
+      a { color:#cec5ff; }
+      .top { display:none; }
     </style>
+    <link rel="stylesheet" href="../typography.css" />
+    <link rel="stylesheet" href="../reading.css" />
   </head>
   <body>
+    <div class="wrap">
+      <nav class="top" aria-label="Main">
+        <a href="../"><img src="../brand/mercury-icon.png" alt="MErcury Dynamic Island logo" width="46" />MErcury</a>
+        <a href="../#archive">Release archive</a>
+      </nav>
     <main class="card">
       <div class="meta">
         <span class="badge">v1.1.3 · Stable</span>
@@ -125,6 +57,12 @@
       <h2>Updating from an earlier version</h2>
       <p>Go to Settings → About → Check for Updates, or run the <a href="https://elementlabs.site/#download">Windows installer</a> over your current version. The installer includes English speech recognition.</p>
       <div class="note">Your settings, license and remaining trial time carry over. The 7-day trial starts when you activate your email code. Reinstalling does not restart it. <a href="https://elementlabs.site/manage.html?trial=1">Request a trial code</a>.</div>
+      <footer>
+        <a href="../">Overview</a>
+        <a href="../#download">Latest download</a>
+        <a href="../manage.html">Manage license</a>
+      </footer>
     </main>
+    </div>
   </body>
 </html>

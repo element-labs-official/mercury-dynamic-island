@@ -1,0 +1,57 @@
+* { box-sizing:border-box; }
+body {
+  margin:0; padding:0 5% 60px; min-height:100vh; color:var(--quiet); background:var(--paper);
+  font:16px/1.75 var(--sans); -webkit-font-smoothing:antialiased;
+}
+body::before {
+  content:""; position:absolute; inset:0 0 auto; height:clamp(570px,62vw,1100px); z-index:-1;
+  background:linear-gradient(#f6f9fcaa,transparent),url("./brand/tide.webp") 63% top / cover no-repeat; mask-image:linear-gradient(black 50%,transparent);
+}
+.wrap { max-width:850px; margin:auto; }
+.top,footer,.links,.top a,.meta { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+.top { padding:30px 0; justify-content:space-between; }
+.top a:first-child { color:var(--ink); font-size:23px; font-weight:640; letter-spacing:-.05em; gap:9px; }
+.top a:last-child,.primary { border-radius:30px; padding:8px 19px; background:var(--ink); color:white; box-shadow:var(--rim); font-size:14px; }
+.card {
+  border:1px solid var(--line); border-radius:28px; background:#ffffffed; backdrop-filter:blur(22px); padding:clamp(24px,5vw,60px);
+  box-shadow:var(--shadow),0 18px 56px #1634551c; overflow-wrap:anywhere;
+}
+a { color:var(--accent); text-decoration:none; font-weight:550; }
+a:hover,.card :is(p,li,.note) a { text-decoration:underline; text-underline-offset:3px; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+h1,h2,.top a:first-child { font-family:var(--display); }
+h1,h2,strong { color:var(--ink); }
+h1 { margin:0; font-size:clamp(34px,4.3vw,56px); letter-spacing:-.055em; font-weight:555; line-height:1.1; }
+h2 { font-size:clamp(20px,2.2vw,24px); font-weight:580; letter-spacing:-.035em; margin:36px 0 10px; line-height:1.4; }
+strong { font-weight:600; }
+p { margin:12px 0 0; }
+.updated,footer,.meta { font-size:14px; color:var(--quiet); }
+.updated { margin-top:16px; padding-bottom:28px; border-bottom:1px solid var(--line); }
+ul { padding-left:1.3em; }
+li { margin-top:10px; }
+li::marker { color:var(--accent); }
+code { background:var(--pale); padding:2px 4px; border-radius:5px; }
+footer { padding-top:25px; margin-top:40px; border-top:1px solid var(--line); gap:8px 22px; }
+.meta { margin-bottom:18px; }
+.badge { background:#d6f0e7; color:#14533b; font-size:13px; font-weight:550; padding:3px 12px; border-radius:24px; }
+.meta + h1 { font-size:clamp(26px,3.7vw,40px); }
+.lead { font-size:1.06em; margin-top:18px; }
+.note { margin-top:26px; padding:16px; border-radius:16px; background:var(--pale); font-size:14px; }
+.missing { display:grid; place-items:center; text-align:center; padding-block:36px; }
+.missing::before { height:100%; }
+.missing .card { max-width:640px; background:#ffffffef; backdrop-filter:blur(24px); }
+.missing .updated { margin:0 0 12px; border:0; padding-bottom:0; color:var(--accent); }
+.missing h1 { font-size:clamp(32px,5vw,50px); }
+.missing img { margin:0 auto 14px; }
+.links { margin-top:28px; gap:16px 24px; justify-content:center; font-size:14px; }
+@media(max-width:580px) {
+  body { font-size:15px; padding-inline:4%; }
+  .card { padding:22px 18px; border-radius:22px; }
+  .top { padding:20px 0; gap:8px; }
+  .top a:first-child { font-size:18px; gap:6px; }
+  .top img { width:38px; }
+  .top a:last-child { font-size:12px; padding:8px 14px; }
+  .meta { gap:8px; font-size:12px; }
+  .updated { font-size:13px; padding-bottom:20px; }
+  h2 { margin-top:28px; }
+}

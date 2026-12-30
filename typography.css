@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight:400;
+  font-display:swap;
+  src:url("./fonts/instrument-serif.woff2") format("woff2");
+}
+@font-face {
+  font-family:Inter;
+  font-weight:100 900;
+  font-display:swap;
+  src:url("./fonts/inter.woff2") format("woff2");
+}
+:root {
+  --sans:Inter, "Segoe UI", sans-serif;
+  --display:var(--sans);
+  --serif:"Instrument Serif", Georgia, serif;
+  --ink:#0b1829;
+  --accent:#1755a3;
+  --quiet:#4b5c70;
+  --paper:#f6f9fc;
+  --surface:#fff;
+  --pale:#edf2f8;
+  --selected:#dceafd;
+  --line:#20395622;
+  --shadow:inset 0 1px 0 #ffffffe6,0 12px 45px -20px #23466919;
+  --rim:inset 0 1px 1px #fff3, inset 0 -1px 2px #0927461c;
+  color-scheme:light;
+}
